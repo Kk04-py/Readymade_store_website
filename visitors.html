@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Visitors - Bedi Readymade Store</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Table styles */
+        .customers-section {
+            margin-top: 2rem;
+        }
+        
+        .table-container {
+            background: white;
+            border-radius: 15px;
+            padding: 2rem;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+            overflow-x: auto;
+            margin-top: 2rem;
+        }
+        
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 1rem;
+        }
+        
+        th, td {
+            padding: 1rem;
+            text-align: left;
+            border-bottom: 1px solid #eee;
+        }
+        
+        th {
+            background: linear-gradient(45deg, #e74c3c, #c0392b);
+            color: white;
+            font-weight: 600;
+            text-transform: uppercase;
+            font-size: 0.9rem;
+            letter-spacing: 1px;
+        }
+        
+        tr:hover {
+            background: #f8f9fa;
+            transform: scale(1.01);
+            transition: all 0.3s;
+        }
+        
+        .feedback {
+            font-style: italic;
+            color: #555;
+            max-width: 400px;
+        }
+        
+        .hero-customers {
+            text-align: center;
+            padding: 4rem 0;
+            background: rgba(255,255,255,0.95);
+            border-radius: 20px;
+            margin: 2rem 0;
+        }
+        
+        @media (max-width: 768px) {
+            th, td {
+                padding: 0.8rem 0.5rem;
+                font-size: 0.9rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav class="container">
+            <a href="index.html" class="logo">👔 Bedi Readymade</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                
+                <li><a href="products.html">Products</a></li>
+                <li><a href="visitors.html">Visitors</a></li>
+                <li><a href="contact.html">Sign Up</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section class="hero-customers">
+            <h1>👥 Our Happy Customers</h1>
+            <p style="font-size: 1.3rem; color: #666;">Real feedback from our 1000+ satisfied customers</p>
+        </section>
+
+        <section class="customers-section">
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>#</th>
+                            <th>Customer Name</th>
+                            <th>Purchases</th>
+                            <th>Feedback</th>
+                            <th>Rating</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>1</td>
+                            <td><strong>Rahul Sharma</strong></td>
+                            <td>Formal Shirts (3)</td>
+                            <td class="feedback">"Best quality formal shirts at reasonable prices. Perfect fit and great service!"</td>
+                            <td>⭐⭐⭐⭐⭐</td>
+                        </tr>
+                        <tr>
+                            <td>2</td>
+                            <td><strong>Priya Singh</strong></td>
+                            <td>Sarees (2), Kurtis (4)</td>
+                            <td class="feedback">"Absolutely love the saree collection! Latest designs and excellent fabric quality."</td>
+                            <td>⭐⭐⭐⭐⭐</td>
+                        </tr>
+                        <tr>
+                            <td>3</td>
+                            <td><strong>Amit Kumar</strong></td>
+                            <td>Kids Wear (5), T-Shirts (2)</td>
+                            <td class="feedback">"Great variety for kids and very affordable. My son loves his new clothes!"</td>
+                            <td>⭐⭐⭐⭐⭐</td>
+                        </tr>
+                        <tr>
+                            <td>4</td>
+                            <td><strong>Neha Patel</strong></td>
+                            <td>Office Wear (4)</td>
+                            <td class="feedback">"Perfect for professional wear. Comfortable and stylish. Highly recommended!"</td>
+                            <td>⭐⭐⭐⭐⭐</td>
+                        </tr>
+                        <tr>
+                            <td>5</td>
+                            <td><strong>Vikram Reddy</strong></td>
+                            <td>Jeans (2), Shirts (3)</td>
+                            <td class="feedback">"Slim fit jeans are amazing! Good stretch and perfect length. Will shop again."</td>
+                            <td>⭐⭐⭐⭐⭐</td>
+                        </tr>
+                        <tr>
+                            <td>6</td>
+                            <td><strong>Anita Desai</strong></td>
+                            <td>Ethnic Wear (3)</td>
+                            <td class="feedback">"Beautiful kurtas for festivals. Free alteration service is a big plus!"</td>
+                            <td>⭐⭐⭐⭐⭐</td>
+                        </tr>
+                        <tr>
+                            <td>7</td>
+                            <td><strong>Suresh Gupta</strong></td>
+                            <td>Suits (1), Shirts (4)</td>
+                            <td class="feedback">"Wedding suit was perfect! Tailoring done same day. Excellent experience."</td>
+                            <td>⭐⭐⭐⭐⭐</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 Bedi Readymade Store. Quality you trust! 💝</p>
+    </footer>
+</body>
+</html>
